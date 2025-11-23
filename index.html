@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Quarterly Earnings Report</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/white.css" id="theme">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Title -->
+            <section>
+                <h1>Quarterly Earnings Report</h1>
+                <p>Email: 22f3000075@ds.study.iitm.ac.in</p>
+            </section>
+
+            <!-- Slide 2: Markdown -->
+            <section data-markdown>
+                <script type="text/template">
+                ## Key Highlights
+
+                - Revenue growth: 12%
+                - Net Profit margin: 8%
+                - Customer base increased by 5%
+                </script>
+            </section>
+
+            <!-- Slide 3: Animated Fragments -->
+            <section>
+                <h2>Revenue Breakdown</h2>
+                <ul>
+                    <li class="fragment">Product A: $1.2M</li>
+                    <li class="fragment">Product B: $0.8M</li>
+                    <li class="fragment">Product C: $0.5M</li>
+                </ul>
+            </section>
+
+            <!-- Slide 4: Code Sample -->
+            <section>
+                <h2>Python Example</h2>
+                <pre><code class="language-python">
+# Calculate ROI
+investment = 100000
+profit = 12000
+roi = (profit / investment) * 100
+print(f"ROI: {roi}%")
+                </code></pre>
+            </section>
+
+            <!-- Slide 5: Math Formula -->
+            <section>
+                <h2>Financial Formula</h2>
+                <p>Net Profit Margin (NPM):</p>
+                <p>
+                    $$ \text{NPM} = \frac{\text{Net Profit}}{\text{Revenue}} \times 100 $$
+                </p>
+            </section>
+
+            <!-- Slide 6: Speaker Notes -->
+            <section data-markdown data-separator-vertical="^\n\n">
+                <script type="text/template">
+                ## Speaker Notes
+
+                - Welcome stakeholders
+                - Highlight revenue growth
+                - Explain ROI and NPM formulas
+                - Encourage questions at the end
+                </script>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX ]
+        });
+    </script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+</body>
+</html>
